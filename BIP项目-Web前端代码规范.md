@@ -60,12 +60,6 @@
 * 变量和函数一定要声明后再使用
 
 ## 函数命名规则
-### 命名法说明
-* i型：驼峰式写法，首字母小写，如：thisIsAnApple 
-* ii型：驼峰式写法，首字母大写，如：ThisIsAnApple 
-* iii型：下划线式，如this_is_an_apple
-根据不同类型的内容，必须严格采用如下的命名法：
-***
 * 变量名/参数名/函数名：驼峰式写法，首字母小写，如：thisIsAnApple
 * 方法/属性：驼峰式写法，首字母小写，如：thisIsAnApple
 * 命名空间：驼峰式写法，首字母小写，如：thisIsAnApple
