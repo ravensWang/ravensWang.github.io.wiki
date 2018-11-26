@@ -31,7 +31,7 @@
 * 尽可能使用短的十六进制数值,例如使用 #fff 替代 #ffffff。
 * 为选择器中的属性取值添加引号,例如 input[type="text"]。 他们只在某些情况下可有可无,所以都使用引号可以增加一致性。
 * 不要为 0 指明单位,比如使用 margin: 0; 而不是 margin: 0px;。
-`
+```
 /* Bad CSS */
 .selector, .selector-secondary, .selector[type=text] { 
   margin: 0px 0px 15px; 
@@ -44,7 +44,7 @@
   background-color: rgba(0,0,0,.5); 
   box-shadow: 0 1px 2px #ccc, inset 0 1px 0 #fff;
 } 
-`
+```
 * 使用 class 而不是通用元素标签来优化渲染性能。
 * 减少选择器的长度,每个组合选择器选择器的条目应该尽量控制在 3 个以内。
 * 只在必要的情况下使用后代选择器 (例如,没有使用带前缀 classes 的情况)。
